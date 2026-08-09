@@ -1,8 +1,7 @@
 # Hi, I'm Ashutosh 👋
 
 💻 **B.Tech CSE Student (2nd Year)**
-🌱 **Currently Web Development Intern**
-🚀 Passionate about building scalable web applications and continuously improving my development skills.
+🚀 building scalable web applications and continuously improving my development skills.
 
 ---
 
@@ -39,7 +38,6 @@
 ### Tools
 - Git
 - GitHub
-- VS Code
 - Postman
 - Figma
 
